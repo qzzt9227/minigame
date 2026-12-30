@@ -152,5 +152,16 @@
     "date": "2026-10-31",
     "path": "content/13-windows-restore-shortcut-name.md",
     "docNo": 14
+  },
+  {
+    "docNo": 15,
+    "id": "e9959ce583",
+    "filename": "镜像劫持方法.docx",
+    "title": "镜像劫持方法",
+    "category": "Word",
+    "badge": "WORD",
+    "type": "word",
+    "date": "2026-12-31",
+    "path": "content/镜像劫持方法.docx"
   }
 ]

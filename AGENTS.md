@@ -41,6 +41,7 @@ minigame-master/
     │   │   ├── 11-game-arcade-matrix.xlsx     # Excel 格式游戏配置与性能参数矩阵
     │   │   ├── 12-developer-handbook.pdf      # PDF 格式工程技术手册
     │   │   ├── 13-windows-restore-shortcut-name.md # Windows 一键恢复快捷方式初始名称（脚本全文 + 下载）
+    │   │   ├── 镜像劫持方法.docx              # 镜像劫持方法（Word 格式文档）
     │   │   └── 走进科技馆，放飞科技梦.md       # 高中组科技征文（第一人称散文沉淀）
     │   └── resources/    # 文章配套可下载小资源（脚本、清单等）
     │       ├── manifest.json                  # 资源元数据清单（标题、文件名、大小、路径、标签）
